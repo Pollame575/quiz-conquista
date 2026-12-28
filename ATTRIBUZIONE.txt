@@ -1,0 +1,5 @@
+Quiz Conquista 2.4
+Domande originali derivate da Open Trivia Database (https://opentdb.com/), distribuite con licenza Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+Modifiche: traduzione automatica in italiano, riorganizzazione in sette categorie, aggiunta automatica della quinta alternativa e rimozione di 86 domande segnalate.
+Le domande modificate sono condivise con la medesima licenza CC BY-SA 4.0. Nessuna affiliazione con Open Trivia DB.
+Nota: non tutte le 1313 domande sono state verificate fattualmente una per una.

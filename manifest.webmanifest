@@ -1,1 +1,1 @@
-{"name":"Quiz Conquista 2.3 English","short_name":"Quiz Conquista","start_url":"./","scope":"./","display":"standalone","background_color":"#101b2c","theme_color":"#112139","lang":"en"}
+{"name":"Quiz Conquista 2.4","short_name":"Quiz Conquista","description":"Battaglie a quiz in italiano","lang":"it","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#eaf0f5","theme_color":"#13263b","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
