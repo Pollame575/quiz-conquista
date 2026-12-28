@@ -1,8 +1,0 @@
-QUIZ CONQUISTA 2.3 - ANTEPRIMA, NON DATABASE DEFINITIVO
-Questa anteprima include 70 domande italiane con cinque risposte, 10 per ciascuna delle 7 categorie.
-Il file trivia_1399_da_revisionare.json contiene le 1399 domande originali IN INGLESE, NON VERIFICATE, raggruppate nelle sette categorie proposte. Non viene caricato dall'app.
-Le 70 domande sono state preparate separatamente come set dimostrativo; non rappresentano la traduzione completa dell'archivio Trivia.
-Per aggiornare GitHub Pages caricare index.html, questions.js, sw.js, manifest.webmanifest nella root del repository, dopo aver fatto una copia dei file esistenti.
-Regole: tre domande a testa, attacco per primo, difesa dopo, stessi quesiti e ordine, 10 s a risposta. La difesa vince ogni confronto tranne quando solo l'attaccante risponde correttamente. Perdite limitate dal numero minimo di carri dichiarati, con soglia sulle tre domande.
-Difficolta: selezione su ciclo di 4 estrazioni easy/medium/medium/hard, compatibilmente con la disponibilita della categoria. Non mostrata ai giocatori.
-Origine archivio: Open Trivia Database, CC BY-SA 4.0, https://opentdb.com/ ; attribuzione richiesta per eventuale pubblicazione di materiale derivato.
