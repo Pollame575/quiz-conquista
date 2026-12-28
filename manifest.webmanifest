@@ -1,0 +1,1 @@
+{"name": "Quiz Conquista", "short_name": "Quiz Conquista", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0d1728", "theme_color": "#111c2e", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
